@@ -6,5 +6,7 @@ Playable Bass.EXE / Forte.EXE ROM hack for Rockman EXE WS (WonderSwan Color).
 <img width="448" height="288" alt="Save" src="https://github.com/user-attachments/assets/ba598210-aa75-46f7-9b8f-d1ecad752ad7" />
 
 If you want Japanese text to remain use: Bass_EXE_WS_Japanese_Text_from_Japan_Version.ips
+
 If you have the English patched version already use: Bass_EXE_WS_from_English_Patched_Version.ips
+
 If you don't have the English patched version use: Bass_EXE_WS_from_Japan_Version.ips
